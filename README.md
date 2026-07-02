@@ -28,4 +28,4 @@ statsmodels · yfinance · matplotlib · Binance API
 ## Available for freelance work
 
 Open to Python automation, data scraping, pipeline and dashboard projects.
-Find me on [Upwork](https://www.upwork.com/freelancers/~01e8e0e0e0e0e0e0e0) or reach out via GitHub.
+Find me on [Upwork](https://www.upwork.com/freelancers/~011a2a3998514dc67b) or reach out via GitHub.
